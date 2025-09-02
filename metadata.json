@@ -1,0 +1,6 @@
+{
+  "name": "ai_anomaly_guard.py",
+  "description": "This is a simple one-line Python security tool that uses machine learning (Isolation Forest) to detect anomalies in log files or text streams.\nIt converts each line of input into numerical features, trains an anomaly detection model, and flags unusual entries as potential security issues or suspicious activity.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
